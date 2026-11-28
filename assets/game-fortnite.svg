@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="stormGlow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="40%" stop-color="#6d28d9" />
+      <stop offset="80%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#070618" />
+    </radialGradient>
+    <linearGradient id="floorGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#070618" stop-opacity="1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#stormGlow)" />
+  <!-- Lightning / Rift -->
+  <path d="M210 20 L185 110 L215 115 L175 215" stroke="#67e8f9" stroke-width="4" fill="none" filter="url(#glow)" opacity="0.85" />
+  <path d="M75 60 L95 120 L70 128 L100 185" stroke="#e879f9" stroke-width="2.5" fill="none" opacity="0.55" />
+  <!-- Storm Clouds -->
+  <ellipse cx="90" cy="70" rx="110" ry="38" fill="#2e1065" opacity="0.6" />
+  <ellipse cx="310" cy="80" rx="115" ry="42" fill="#3b0764" opacity="0.6" />
+  <!-- Perspective Neon Grid Ground -->
+  <polygon points="0,295 400,295 400,400 0,400" fill="url(#floorGlow)" opacity="0.45" />
+  <g stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1">
+    <line x1="0" y1="315" x2="400" y2="315" />
+    <line x1="0" y1="340" x2="400" y2="340" />
+    <line x1="0" y1="370" x2="400" y2="370" />
+    <line x1="200" y1="295" x2="20" y2="400" />
+    <line x1="200" y1="295" x2="110" y2="400" />
+    <line x1="200" y1="295" x2="200" y2="400" />
+    <line x1="200" y1="295" x2="290" y2="400" />
+    <line x1="200" y1="295" x2="380" y2="400" />
+  </g>
+  <!-- Left Hero Silhouette -->
+  <g transform="translate(55, 165)">
+    <ellipse cx="45" cy="18" rx="16" ry="18" fill="#131032" stroke="#a855f7" stroke-width="2" />
+    <path d="M18 42 L72 42 L82 145 L56 145 L48 92 L40 145 L12 145 Z" fill="#110e2c" stroke="#a855f7" stroke-width="2" />
+    <rect x="36" y="14" width="18" height="6" rx="2" fill="#22d3ee" filter="url(#glow)" />
+  </g>
+  <!-- Right Hero Silhouette -->
+  <g transform="translate(245, 170)">
+    <ellipse cx="45" cy="18" rx="16" ry="18" fill="#131032" stroke="#22d3ee" stroke-width="2" />
+    <path d="M18 42 L72 42 L80 140 L54 140 L46 92 L38 140 L14 140 Z" fill="#110e2c" stroke="#22d3ee" stroke-width="2" />
+    <rect x="36" y="14" width="18" height="6" rx="2" fill="#f472b6" filter="url(#glow)" />
+  </g>
+  <!-- Center Hero Silhouette -->
+  <g transform="translate(142, 130)">
+    <ellipse cx="58" cy="22" rx="20" ry="22" fill="#0f0c29" stroke="#e879f9" stroke-width="2.5" />
+    <path d="M22 50 L94 50 L104 185 L70 185 L58 116 L46 185 L14 185 Z" fill="#0b0822" stroke="#e879f9" stroke-width="2.5" />
+    <rect x="46" y="17" width="24" height="7" rx="2" fill="#ffd43b" filter="url(#glow)" />
+    <polygon points="58,64 68,84 58,96 48,84" fill="#22d3ee" opacity="0.85" />
+  </g>
+</svg>
